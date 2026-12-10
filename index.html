@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== EDIT: page title and the description shown in search results ===== -->
+  <title>Giovanni Rubino – Games and Narrative Designer</title>
+  <meta name="description" content="Independent game developer with a focus on game design and narrative design. Giovanni (GioBorrows) Rubino has taught game design, worked on experimental games, games with purpose and interactive art installations.">
+
+  <!-- Preview when the link is shared (Discord, LinkedIn, Slack…).
+       For a preview picture, add:  <meta property="og:image" content="https://YOUR-DOMAIN/media/preview.jpg"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Giovanni Rubino – Games and Narrative Designer">
+  <meta property="og:description" content="Independent game developer with a focus on game design and narrative design.">
+
+  <meta name="theme-color" content="#ffd8b3">
+  <!-- Tiny built-in favicon (a "G" on the accent colour). Replace with <link rel="icon" href="favicon.png"> to use your own. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f39a4c'/%3E%3Ctext x='16' y='23' font-size='21' font-family='Georgia,serif' text-anchor='middle' fill='%232c2536'%3EG%3C/text%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="style.css">
+  <!-- content.js = your projects and carousel selection · script.js = the logic (no need to edit) -->
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- =====================================================================
+       HERO — name, tagline, intro and contact links.  EDIT the text freely.
+       ===================================================================== -->
+  <header class="hero">
+    <div class="wrap hero__inner">
+      <div class="hero__id">
+        <h1 class="hero__name">Giovanni Rubino</h1>
+        <p class="hero__role">Games and Narrative Designer</p>
+      </div>
+      <p class="hero__intro">Independent game developer with a focus on game design and narrative design. I have taught game design and worked on experimental games, games with purpose and interactive art installations.</p>
+
+      <!-- CONTACT LINKS — EDIT the e-mail address and the links here.
+           This is the only place to edit them: the "Get in touch" section
+           at the bottom of the page shows a copy of this list.
+
+           E-MAIL: the address is written in two halves, the part before the @
+           (data-user) and the part after it (data-domain), so robots that
+           scan pages for e-mail addresses don't find it. Visitors click
+           "Show e-mail" to see it. To change it, edit the two halves. -->
+      <ul class="contact-links" id="contact-links" aria-label="Contact">
+        <li class="contact-links__email"><button class="contact-links__mail" type="button" data-user="gioborrows" data-domain="gmail.com">Show e-mail</button></li>
+        <li><a href="https://www.linkedin.com/in/rubinogiov/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://twitter.com/GioBorrows" target="_blank" rel="noopener">Twitter</a></li>
+        <li><a href="https://erik-256.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         CAROUSEL — filled by script.js from the `featured` list in content.js.
+         ===================================================================== -->
+    <section class="featured" id="featured" aria-labelledby="featured-title" aria-roledescription="carousel">
+      <div class="wrap featured__head">
+        <h2 class="featured__title" id="featured-title">Featured work</h2>
+        <div class="carousel__controls">
+          <div class="carousel__dots" id="carousel-dots" role="group" aria-label="Choose a featured project"></div>
+          <button class="carousel__toggle" id="carousel-toggle" type="button" aria-label="Pause the slideshow" hidden>
+            <svg class="icon-pause" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+            <svg class="icon-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="carousel" id="carousel">
+        <button class="carousel__btn carousel__btn--prev" id="carousel-prev" type="button" aria-label="Previous project">&#8249;</button>
+        <ul class="carousel__track" id="carousel-track" role="list" aria-label="Featured projects"></ul>
+        <button class="carousel__btn carousel__btn--next" id="carousel-next" type="button" aria-label="Next project">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROJECT LIST — tag bar + endlessly scrolling list, built by script.js.
+         ===================================================================== -->
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap projects__head">
+        <h2 class="section-title" id="projects-title">All projects</h2>
+        <p class="status" id="status" aria-live="polite"></p>
+      </div>
+
+      <!-- Tag bar (stays visible at the top of the screen while you scroll the list) -->
+      <div class="filter" id="filter">
+        <div class="wrap">
+          <div class="filter__tags" id="filter-tags" role="group" aria-label="Filter projects by tag"></div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="project-grid" id="project-list"></div>
+        <!-- Projects marked  minor: true  in content.js. EDIT the heading freely. -->
+        <h3 class="minor-title" id="minor-title" hidden>Smaller projects</h3>
+        <div class="project-grid project-grid--minor" id="minor-list"></div>
+        <p class="empty" id="empty" hidden>No project has all of the selected tags.</p>
+        <!-- Invisible marker: when it scrolls into view, the next batch of projects is added -->
+        <div id="sentinel" aria-hidden="true"></div>
+        <noscript><p class="empty">This portfolio needs JavaScript to list the projects. Please enable it, or get in touch below.</p></noscript>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT — nothing to edit here: script.js copies the contact links
+         from the top of the page (see CONTACT LINKS above).
+         (There is no contact form: a static site has nowhere to send it.
+          The e-mail link opens the visitor's mail app instead.)
+         ===================================================================== -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 class="section-title" id="contact-title">Get in touch</h2>
+        <ul class="contact-links contact-links--large" data-copy-of="contact-links" aria-label="Contact"></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© <span id="year">2026</span> Giovanni Rubino</div>
+  </footer>
+
+</body>
+</html>
