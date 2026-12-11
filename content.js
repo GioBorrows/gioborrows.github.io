@@ -2,51 +2,7 @@
    content.js — everything you will want to edit regularly lives in this file:
    the carousel selection, the tag order, and the list of projects.
 
-   (Your name, tagline, intro, e-mail and social links are plain text in
-   index.html. Colours and fonts are at the top of style.css.)
-
-   HOW TO ADD A PROJECT
-     Copy any block inside `projects` below, paste it where you want it to
-     appear, and change the fields. Projects are shown in the order they are
-     written here. Don't forget the comma after the closing brace.
-     CONTENT-GUIDE.md (in this folder) explains how to write each field so
-     every entry reads the same way, and has a blank template to copy.
-
-   FIELDS
-     id           Short unique name, lowercase, no spaces ('kickback-slug').
-                  It becomes the link to the project (yoursite.com/#kickback-slug)
-                  and is what you use in `featured` below.
-     title        The project name.
-     year         When you worked on it: '2016', or a range: '2021–2024'.
-                  Shown above the title, together with `role`.
-     role         Your role, like a job title: 'Narrative Designer'.
-                  Several roles: 'Game Designer, Programmer'.
-     subtitle     One line under the title: what the game IS (genre + hook).
-     media        The header image or video. Use one of:
-                    'media/my-image.jpg'      image or GIF (a file in the media/ folder, or a full web address)
-                    'media/trailer.mp4'       a video file (mp4 / webm)
-                    'youtube:VIDEO_ID'        a YouTube video  (the ID is the bit after "v=" in its address)
-                    'vimeo:VIDEO_ID'          a Vimeo video    (the number at the end of its address)
-                  Leave it out and the project is shown without a header.
-     thumb        Optional. A still picture used in the carousel (and as the
-                  cover of a video). Images and YouTube videos get one
-                  automatically; Vimeo and mp4 videos need one if you want a picture.
-     fit          Optional. 'cover' crops the media to fill its frame (default),
-                  'contain' shows it whole, with dark bars if the shape differs.
-                  Handy for square or vertical images.
-     alt          Optional. Describes the image for screen readers (defaults to the title).
-     description  The text. Leave a blank line between paragraphs. Plain text,
-                  except links: [words to click](https://address).
-     tags         The filter tags. Any text works; a new tag appears in the
-                  tag bar by itself. Spell it identically everywhere you use it.
-     links        Optional. Buttons under the text: { label: 'Play on itch.io', url: 'https://…' }
-     minor        Optional. Write  minor: true  for smaller things (jams, coursework,
-                  side projects). They are shown after all the main projects,
-                  in a "Smaller projects" section with half-size cards.
-                  Visitors don't see this as a tag.
-
-   Open the browser console (F12) if something doesn't show up: the site prints
-   a warning there for typical mistakes (missing or duplicated ids, etc.).
+   
    ============================================================================= */
 
 const PORTFOLIO = {
@@ -66,14 +22,10 @@ const PORTFOLIO = {
 
   /* ---------------------------------------------------------------------------
      TAG BAR — tag groups
-     Each group gets its own colour (set in style.css, "Tag colours").
-     Tags appear in the tag bar group by group, in the order written here.
-     A tag that is used by a project but not listed in any group still works:
-     it comes last, in grey.
-       domain  what I did (knowledge domain)        → orange
-       kind    what kind of project it is           → green
-       team    who made it / in what setting        → blue
-       tech    platforms and technology             → purple
+       domain         → orange
+       kind          → green
+       team          → blue
+       tech          → purple
      Move a tag to another group by moving its line.
      A tag only appears in the tag bar once at least one project uses it.
      --------------------------------------------------------------------------- */
@@ -110,12 +62,8 @@ const PORTFOLIO = {
      OPTIONS
      pageSize   How many projects are added each time the visitor scrolls near
                 the bottom of the list (the list keeps loading as you scroll).
-     tagMatch   What happens when several tags are selected:
-                  'all' → show only projects that have ALL of the selected tags
-                          (each click narrows the list; tags that would leave
-                          nothing to show are greyed out)
-                  'any' → show projects that have AT LEAST ONE of the selected tags
-     carouselSeconds  How long each featured project stays before the carousel
+     
+      carouselSeconds  How long each featured project stays before the carousel
                 moves on by itself. 0 = never moves by itself.
      --------------------------------------------------------------------------- */
   options: {
@@ -131,7 +79,6 @@ const PORTFOLIO = {
   
   
  /*   
-  CLAWPUNK
   
   LAH
 */  
@@ -244,7 +191,7 @@ const PORTFOLIO = {
       minor: true,
       title: 'Tap Clicker',
       subtitle: 'Unity simple mobile clicker game',
-      media: 'media/tapclicker.gif', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (square GIF)
+      media: 'media/tapclicker.gif', 
       fit: 'contain', // square GIF
       alt: 'Gameplay of Tap Clicker',
       description: `
@@ -278,7 +225,7 @@ const PORTFOLIO = {
       title: 'GunDropper',
       subtitle: 'VR Co-op wave shooter developed in GGJ 2018',
       media: 'media/GunDropper - VR Game.mp4',
-      thumb: 'media/gundropper-thumb.png', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (still used as video cover + carousel picture)
+      thumb: 'media/gundropper-thumb.png', 
       alt: 'GunDropper gameplay',
       description: `
         2 players, waves of enemies that can be shot only with the right colored weapon. Weapon colors change by passing the weapon to the other player through the portals on the floor.
@@ -289,7 +236,7 @@ const PORTFOLIO = {
       `,
       tags: ['Game Jam', 'Art & Animation', 'Unity', 'VR', 'Team Project'],
       links: [
-        { label: 'GGJ link (might be an out of date build :P)', url: 'https://globalgamejam.org/2018/games/gundropper-vr' },
+        { label: 'GGJ project page:', url: 'https://globalgamejam.org/2018/games/gundropper-vr' },
       ],
     },
 
