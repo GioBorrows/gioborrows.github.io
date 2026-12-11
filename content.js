@@ -85,28 +85,24 @@ const PORTFOLIO = {
       'Programming',
       'Art & Animation',
 	  'Production',
-    ],    
-   
+    ],
+    kind: [
+      'Serious Games',
+      'Experimental',
+      'Installation',
+      'Game Jam',
+    ],
+    team: [
+      'Solo Project',
+      'Team Project',
+      'Research Project',
+    ],
     tech: [
       'PC',
       'Mobile',
       'VR',
       'Unity',
       'Unreal Engine',
-	  'Godot',
-    ],
-	
-	 team: [
-      'Solo Project',
-      'Team Project',
-      'Research Project',
-    ],
-	
-	kind: [
-      'Serious Games',
-      'Experimental',
-      'Installation',
-      'Game Jam',
     ],
   },
 
@@ -248,7 +244,7 @@ const PORTFOLIO = {
       minor: true,
       title: 'Tap Clicker',
       subtitle: 'Unity simple mobile clicker game',
-      media: 'media/tapclicker.gif', 
+      media: 'media/tapclicker.gif', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (square GIF)
       fit: 'contain', // square GIF
       alt: 'Gameplay of Tap Clicker',
       description: `
@@ -281,7 +277,7 @@ const PORTFOLIO = {
       minor: true,
       title: 'GunDropper',
       subtitle: 'VR Co-op wave shooter developed in GGJ 2018',
-      media: 'media/gungropper - vr game.mp4',
+      media: 'media/GunDropper - VR Game.mp4',
       thumb: 'media/gundropper-thumb.png', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (still used as video cover + carousel picture)
       alt: 'GunDropper gameplay',
       description: `
