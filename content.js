@@ -57,10 +57,9 @@ const PORTFOLIO = {
      of any project from the list below. Clicking a slide jumps to that project.
      --------------------------------------------------------------------------- */
   featured: [
+	'The-Abbess-Garden',
     'kickback-slug',
     'whodunit-padma',
-    'drip',
-    'domus',
     'tevi',
     'tilt',
   ],
@@ -130,6 +129,12 @@ const PORTFOLIO = {
      --------------------------------------------------------------------------- */
   projects: [
   
+  
+ /*   
+  CLAWPUNK
+  
+  LAH
+*/  
       {
       id: 'The-Abbess-Garden',
       title: 'The Abbess Garden',
@@ -145,6 +150,42 @@ const PORTFOLIO = {
       tags: ['Narrative Design', 'Games Writing', 'Team Project', 'Unity', 'PC'],
       links: [
         { label: 'Play on Steam', url: 'https://store.steampowered.com/app/3411970/The_Abbess_Garden/' },
+      ],
+    },
+	
+	  {
+      id: 'clawpunk',
+      title: 'Clawpunk',
+      year: '2025',
+      role: 'Narrative Designer and writer',
+      subtitle: 'Punk action packed roguelite',
+      media: 'youtube:oQuaepv48kw',
+      description: `
+        Super fast action roguelite where players can switch characters between 9 cats.
+
+        I contributed to early ideation and consulted for narrative design and character design. In production I wrote and storyboarded the cinematics and directed the VO.
+      `,
+      tags: ['Narrative Design', 'Games Writing', 'Team Project', 'Unity', 'PC'],
+      links: [
+        { label: 'Play on Steam', url: 'https://store.steampowered.com/app/2990370/CLAWPUNK/' },
+      ],
+    },
+	
+	    {
+      id: 'Frozen-Assets',
+      title: 'Frozen Assets',
+      year: '2024',
+      role: 'Most things',
+      subtitle: 'Slow, management political game',
+      media: 'media/frozenassets.gif',
+      description: `
+        Made for the Eat the Rich AMAZE game jam.
+
+        Used it as a chance to manage a project working with some of my favourite people for the pleasure of it. I managed the project, programmed, designed and did the 3D art for the whole thing.
+      `,
+      tags: ['Narrative Design', 'Team Project', 'Serious Games', 'Godot', 'PC', 'Production'],
+      links: [
+        { label: 'Play on itch.io', url: 'https://gioborrows.itch.io/frozen-assets' },
       ],
     },
 
@@ -166,6 +207,7 @@ const PORTFOLIO = {
 
     {
       id: 'recess',
+	  minor: true,
       title: 'Recess',
       subtitle: 'UE4 project currently finalist in the Life.Love competition',
       media: 'youtube:kkLvmYw3MSI',
@@ -202,7 +244,7 @@ const PORTFOLIO = {
       minor: true,
       title: 'Tap Clicker',
       subtitle: 'Unity simple mobile clicker game',
-      media: 'media/tap-clicker.gif', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (square GIF)
+      media: 'media/tapclicker.gif', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (square GIF)
       fit: 'contain', // square GIF
       alt: 'Gameplay of Tap Clicker',
       description: `
@@ -235,8 +277,8 @@ const PORTFOLIO = {
       minor: true,
       title: 'GunDropper',
       subtitle: 'VR Co-op wave shooter developed in GGJ 2018',
-      media: 'media/gundropper.mp4', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (720p gameplay video)
-      thumb: 'media/gundropper-thumb.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (still used as video cover + carousel picture)
+      media: 'media/GunDropper - VR Game.mp4',
+      thumb: 'media/gundropper-thumb.png', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (still used as video cover + carousel picture)
       alt: 'GunDropper gameplay',
       description: `
         2 players, waves of enemies that can be shot only with the right colored weapon. Weapon colors change by passing the weapon to the other player through the portals on the floor.
@@ -253,9 +295,10 @@ const PORTFOLIO = {
 
     {
       id: 'mostascene',
+	  minor: true,
       title: 'MostaScene',
       subtitle: 'Mobile game on exploring an area of Padova',
-      media: 'media/mostascene.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (square logo)
+      media: 'media/mostascene.png',
       fit: 'contain', // square logo
       alt: 'MostaScene logo',
       description: `
@@ -269,9 +312,10 @@ const PORTFOLIO = {
 
     {
       id: 'domus',
+	  minor: true,
       title: 'Domus',
       subtitle: 'UE4 collaborative city management game',
-      media: 'media/domus.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (screenshot)
+      media: 'media/domus.gif', 
       alt: 'Screenshot of Domus',
       description: `
         Domus is a ‘slow’ city building game about the struggle to maintain relevance and authenticity of rural areas. Players manage residential real estate in a small town. Town and inhabitants are fully simulated and evolve based on players (limited) decisions. All changes leave a trace, renovating or demolishing property leaves pieces of the original building, people living somewhere will leave traces of their life there.
@@ -286,9 +330,10 @@ const PORTFOLIO = {
 
     {
       id: 'drip',
+	  minor: true,
       title: 'Drip',
       subtitle: 'Serious VR city management game on the first Palestinian planned city',
-      media: 'media/drip.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (artwork)
+      media: 'media/drip.png',
       alt: 'Artwork for Drip',
       description: `
         Documentary game on the Israeli-Palestinian crisis. Developed with documentary filmmaker Kate Stonehill, Drip is an experiential journey through the West Bank about the first Palestinian planned city: Rawabi. The piece longs to inform on the real bureaucratic hurdles that prevent Rawabi to be completed. All this, using material shot by Kate Stonehill during production in her documentary on the same subject “Rawabi”. The project is currently being designed and looking for funding. In its latest iteration it's a VR city-building game.
@@ -308,31 +353,12 @@ const PORTFOLIO = {
     },
 
     {
-      id: 'volcanalia',
-      minor: true,
-      title: 'Volcanalia',
-      subtitle: 'Unity Project developed during GGJ 2016',
-      media: 'media/volcanalia.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (screenshot)
-      alt: 'Screenshot of Volcanalia',
-      description: `
-        Save the island from the volcano. Developed during the Global Game Jam 2016. I worked on the design and produced all art and animations.
-
-        The objective of the game is to quickly scour the island to pick up animals and throw them in the volcano, so as to appease the gods and avoid the destruction of the island. While it plays in a somewhat hectic manner, I did put a fair amount of effort in designing the map, with a whole bunch of details and lore that would hopefully be more noticeable if one were to wander around a bit, ignoring the looming eruption.
-
-        Move with WASD, pick up and throw animals by clicking.
-      `,
-      tags: ['Game Jam', 'Game Design', 'Art & Animation', 'Unity', 'PC', 'Team Project'],
-      links: [
-        { label: 'Download and Play (.exe)', url: 'https://globalgamejam.org/2016/games/volcanalia' },
-      ],
-    },
-
-    {
       id: 'esol',
+	  minor: true,
       title: 'ESol',
       subtitle: 'Unity project developed with EU funding',
-      media: 'media/esol.gif', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (vertical GIF; an .mp4 works too)
-      fit: 'contain', // vertical (phone-shaped) GIF
+      media: 'media/esol.gif', 
+      fit: 'contain', // vertical
       alt: 'Time-lapse of ESol gameplay',
       description: `
         Keep the flower alive despite pollution. I was part of the group that developed the initial pitch document that proceeded to win MyGeoss Call for Innovative Apps for the European Commission, which allowed us to finance full production and release of the game.
@@ -342,26 +368,6 @@ const PORTFOLIO = {
       tags: ['Serious Games', 'Game Design', 'Art & Animation', 'Unity', 'Mobile', 'Team Project'],
       links: [
         { label: 'Download and Play (.apk)', url: 'http://digitalearthlab.jrc.ec.europa.eu/app/e-sol-untold-rubies' },
-      ],
-    },
-
-    {
-      id: 'write-a-novel',
-      minor: true,
-      title: 'Write a Novel',
-      subtitle: 'Management game on surviving as a Writer',
-      media: 'media/write-a-novel.jpg', // TODO WIX-MEDIA: was on Wix. Put your local file at this path (or change the path). (screenshot)
-      alt: 'Screenshot of Write a Novel',
-      description: `
-        Manage your needs to become a successful writer. Created in a week as coursework.
-
-        “Write a Novel” is a management game in which you play as a writer trying to reach success by producing complete works, improving your skills and managing your survival needs.
-
-        Use mouse to play. Click once on books to see their details. Double click to start a work session.
-      `,
-      tags: ['Game Design', 'PC', 'Solo Project'],
-      links: [
-        { label: 'Download and play (.exe)', url: 'https://drive.google.com/open?id=0B1Ew00SAbVtoN21XbFVvNk5sTGM' },
       ],
     },
 
